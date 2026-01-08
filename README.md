@@ -1,16 +1,20 @@
-## Hi there 👋
+## 👋 Hi, I'm Jonathan
 
-<!--
-**jchan-cyber/jchan-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring Cybersecurity Professional, who recently graduated in Computer Science at the University of Sydney. 
 
-Here are some ideas to get you started:
+### 🔐 Interests
+- SOC & Incident Response
+- SIEM & Log Analysis
+- Linux & Networking
+- Cloud Security (AWS basics)
+- Governance Risk & Compliance
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tools I'm Learning
+- Linux, Bash
+- Python
+- Git & GitHub
+- Wireshark, tcpdump
+- Splunk / Chronicle
+
+### 📂 Projects
+Check out my repositories below ⬇️
